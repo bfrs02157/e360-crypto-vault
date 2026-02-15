@@ -1,0 +1,1185 @@
+.no-value-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.no-value-note {
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+.raw-toggle {
+  margin-top: 0.25rem;
+}
+
+.raw-toggle summary {
+  cursor: pointer;
+  color: #4c63d2;
+  font-weight: 600;
+}
+
+.raw-pre {
+  margin-top: 0.5rem;
+  background: #0b1020;
+  color: #e5e7eb;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  overflow-x: auto;
+  border: 1px solid #1f2937;
+}
+
+.AppEnhanced {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 3rem 1.25rem 1.25rem 1.25rem;
+}
+
+.main-container {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px) saturate(180%);
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 
+    0 32px 64px rgba(0, 0, 0, 0.12),
+    0 16px 32px rgba(0, 0, 0, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  padding: 32px;
+  width: 100%;
+  max-width: 1200px;
+  position: relative;
+  animation: containerFadeIn 0.8s ease-out;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.header h1 {
+  color: #333;
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+  background-size: 200% 200%;
+  animation: gradientText 3s ease infinite;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: -0.02em;
+}
+
+.header-description {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.main-description {
+  color: #4a5568;
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1.6;
+  margin: 0 0 0.5rem 0;
+  opacity: 0.9;
+  letter-spacing: 0.3px;
+}
+
+/* Inline link styling inside main description */
+.main-description .inline-link {
+  color: #4c63d2;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(76, 99, 210, 0.45);
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+.main-description .inline-link:hover {
+  color: #3f51c1;
+  border-bottom-color: rgba(76, 99, 210, 0.75);
+}
+
+.main-description .inline-link:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(76, 99, 210, 0.25);
+  border-radius: 0.25rem;
+}
+
+.powered-by {
+  font-size: 0.9rem;
+  color: #718096;
+  margin: 0;
+  font-weight: 400;
+  font-style: italic;
+  opacity: 0.8;
+}
+
+.shiprocket-brand {
+  color: #667eea;
+  font-weight: 600;
+  font-style: normal;
+  text-decoration: none;
+}
+
+/* Enhanced link styling for the Powered by badge */
+.powered-by a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.15rem 0.5rem;
+  margin-left: 0.25rem;
+  border-radius: 0.5rem;
+  background: linear-gradient(180deg, rgba(102,126,234,0.09), rgba(102,126,234,0.04));
+  border: 1px solid rgba(102,126,234,0.25);
+  color: #4c63d2;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.12);
+  transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease, transform 0.15s ease;
+}
+
+.powered-by a:hover {
+  background: #ffffff;
+  border-color: #667eea;
+  color: #3f51c1;
+  box-shadow: 0 8px 24px rgba(102, 126, 234, 0.25);
+  transform: translateY(-1px);
+}
+
+.powered-by a:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 12px rgba(102, 126, 234, 0.18);
+}
+
+.powered-by a:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.25);
+}
+
+/* External link indicator */
+.powered-by a::after {
+  content: '↗';
+  font-size: 0.8rem;
+  line-height: 1;
+  color: currentColor;
+}
+
+/* Inherit color for brand span inside the link */
+.powered-by a .shiprocket-brand {
+  color: inherit;
+}
+
+.layout-grid {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+/* Credentials Section */
+.credentials-section {
+  background: rgba(102, 126, 234, 0.05);
+  border: 1px solid rgba(102, 126, 234, 0.2);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  /* Match initial form section height */
+  min-height: 280px;
+}
+
+.credentials-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  background: rgba(102, 126, 234, 0.08);
+}
+
+.credentials-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.credentials-icon {
+  font-size: 1.5rem;
+}
+
+.credentials-title h3 {
+  margin: 0;
+  color: #4c63d2;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.credentials-content {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 1;
+}
+
+.credentials-content .form-group {
+  margin-bottom: 20px;
+  animation: formGroupSlideIn 0.4s ease-out;
+}
+
+.credentials-content .form-group:last-child {
+  margin-bottom: 0;
+}
+
+/* Form Section */
+.form-section {
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  border-radius: 16px;
+  padding: 1.5rem;
+  /* Remove fixed height - let it grow naturally with content */
+}
+
+.compact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+
+
+.compact-form .form-group {
+  margin-bottom: 0;
+  animation: formGroupSlideIn 0.6s ease-out;
+  animation-fill-mode: both;
+}
+
+.compact-form .form-group:nth-child(1) { animation-delay: 0.1s; }
+.compact-form .form-group:nth-child(2) { animation-delay: 0.2s; }
+.compact-form .form-group:nth-child(3) { animation-delay: 0.3s; }
+
+/* Tooltip Styles */
+.input-with-tooltip {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.input-with-tooltip select {
+  flex: 1;
+  min-width: 0; /* allow shrinking on small screens */
+  max-width: 100%;
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 0.75rem;
+  background: white;
+  font-size: 0.95rem;
+  color: #4a5568;
+  font-weight: 500;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 1.25rem;
+  padding-right: 3rem;
+}
+
+.input-with-tooltip select:hover {
+  border-color: #667eea;
+  background-color: #f8fafc;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+}
+
+.input-with-tooltip select:focus {
+  outline: none;
+  border-color: #667eea;
+  background-color: white;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+  transform: translateY(-1px);
+}
+
+.input-with-tooltip select:disabled {
+  background-color: #f1f5f9;
+  color: #94a3b8;
+  cursor: not-allowed;
+  border-color: #e2e8f0;
+  transform: none;
+  box-shadow: none;
+}
+
+.input-with-tooltip select option {
+  padding: 0.75rem 1rem;
+  background: white;
+  color: #4a5568;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.input-with-tooltip select option:hover {
+  background-color: #f8fafc;
+}
+
+.input-with-tooltip select option:checked {
+  background-color: #667eea;
+  color: white;
+}
+
+/* Additional browser-specific overrides */
+.input-with-tooltip select::-ms-expand {
+  display: none;
+}
+
+.input-with-tooltip select::-webkit-select-placeholder {
+  color: #9ca3af;
+}
+
+.input-with-tooltip select:focus::-webkit-select-placeholder {
+  color: transparent;
+}
+
+/* Style the dropdown options list - More aggressive overrides */
+.input-with-tooltip select option {
+  padding: 0.75rem 1rem !important;
+  background: white !important;
+  color: #4a5568 !important;
+  font-size: 0.95rem !important;
+  font-weight: 500 !important;
+  border: none !important;
+  cursor: pointer !important;
+  margin: 0 !important;
+  line-height: 1.5 !important;
+}
+
+.input-with-tooltip select option:hover {
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%) !important;
+  color: #1e293b !important;
+}
+
+.input-with-tooltip select option:checked {
+  background: linear-gradient(135deg, #667eea 0%, #5a67d8 100%) !important;
+  color: white !important;
+  font-weight: 600 !important;
+}
+
+.input-with-tooltip select option:focus {
+  background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e1 100%) !important;
+  color: #1e293b !important;
+}
+
+/* Style the dropdown list container */
+.input-with-tooltip select:focus {
+  outline: none;
+  border-color: #667eea;
+  background-color: white;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+  transform: translateY(-1px);
+}
+
+/* Aggressive webkit overrides */
+.input-with-tooltip select::-webkit-listbox {
+  background: white !important;
+  border: 2px solid #e2e8f0 !important;
+  border-radius: 0.75rem !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15) !important;
+  padding: 0.5rem 0 !important;
+  margin: 0 !important;
+}
+
+.input-with-tooltip select::-webkit-listbox option {
+  background: white !important;
+  color: #4a5568 !important;
+  padding: 0.75rem 1rem !important;
+  margin: 0 !important;
+  border: none !important;
+}
+
+/* Firefox specific dropdown styling */
+.input-with-tooltip select:-moz-focusring {
+  color: transparent !important;
+  text-shadow: 0 0 0 #4a5568 !important;
+}
+
+.input-with-tooltip select:-moz-focusring option {
+  background: white !important;
+  color: #4a5568 !important;
+  padding: 0.75rem 1rem !important;
+  margin: 0 !important;
+}
+
+/* Additional aggressive overrides */
+.input-with-tooltip select option::-moz-focus-inner {
+  border: 0 !important;
+}
+
+.input-with-tooltip select option::-webkit-outer-spin-button,
+.input-with-tooltip select option::-webkit-inner-spin-button {
+  -webkit-appearance: none !important;
+  margin: 0 !important;
+}
+
+/* Target the actual dropdown list container */
+.input-with-tooltip select:focus + .tooltip-container {
+  background: white !important;
+}
+
+/* Force override the dropdown list background */
+.input-with-tooltip select:focus {
+  background-color: white !important;
+}
+
+/* Additional webkit specific overrides */
+.input-with-tooltip select::-webkit-select-placeholder {
+  color: #9ca3af !important;
+}
+
+.input-with-tooltip select:focus::-webkit-select-placeholder {
+  color: transparent !important;
+}
+
+/* Target the dropdown list directly */
+.input-with-tooltip select:focus option {
+  background: white !important;
+  color: #4a5568 !important;
+}
+
+/* Force the dropdown to use our styling */
+.input-with-tooltip select option {
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  appearance: none !important;
+}
+
+.tooltip-container {
+  position: relative;
+  display: inline-block;
+}
+
+.tooltip-icon {
+  font-size: 1.1rem;
+  cursor: pointer;
+  color: #3b82f6;
+  transition: color 0.3s ease;
+  user-select: none;
+}
+
+.tooltip-icon:hover {
+  color: #2563eb;
+}
+
+.tooltip-content {
+  position: absolute;
+  bottom: 100%;
+  right: 0;
+  width: min(90vw, 320px);
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(102, 126, 234, 0.2);
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 1000;
+  margin-bottom: 0.5rem;
+}
+
+/* Adjust tooltip positioning for info icon next to input */
+.input-with-tooltip .tooltip-content {
+  bottom: 100%;
+  right: 0;
+}
+
+.tooltip-container:hover .tooltip-content {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.tooltip-section {
+  margin-bottom: 0.75rem;
+}
+
+.tooltip-section:last-child {
+  margin-bottom: 0;
+}
+
+.tooltip-section strong {
+  display: block;
+  color: #4c63d2;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.tooltip-section p {
+  margin: 0;
+  color: #4a5568;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  font-weight: 400;
+}
+
+/* Tooltip arrow */
+.tooltip-content::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  right: 1rem;
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-top: 8px solid rgba(255, 255, 255, 0.98);
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+/* Radio Group Styles */
+.radio-group {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 1rem 1.5rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 0.75rem;
+  background: white;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  min-width: 140px;
+  font-weight: 500;
+  color: #4a5568;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.radio-option:hover {
+  border-color: #667eea;
+  background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.2);
+}
+
+.radio-option input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.radio-option input[type="radio"]:checked + .radio-label {
+  color: white;
+  font-weight: 600;
+}
+
+.radio-option input[type="radio"]:checked ~ .radio-label {
+  color: white;
+  font-weight: 600;
+}
+
+.radio-option input[type="radio"]:checked {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-color: #667eea;
+  color: white;
+}
+
+.radio-option input[type="radio"]:checked + .radio-label {
+  color: white;
+}
+
+.radio-option input[type="radio"]:checked ~ .radio-label {
+  color: white;
+}
+
+.radio-option:has(input[type="radio"]:checked) {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-color: #667eea;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.3);
+}
+
+.radio-label {
+  font-weight: 500;
+  color: #4a5568;
+  font-size: 0.875rem;
+  transition: color 0.3s ease;
+  text-align: center;
+}
+
+/* Responsive radio group */
+@media (max-width: 768px) {
+  .radio-group {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  .radio-option {
+    min-width: auto;
+    justify-content: flex-start;
+  }
+}
+
+.operation-usecase.compact {
+  padding: 0.75rem 1rem;
+  background: linear-gradient(135deg, rgba(34, 197, 94, 0.05) 0%, rgba(16, 185, 129, 0.05) 100%);
+  border: 1px solid rgba(34, 197, 94, 0.2);
+  border-radius: 0.75rem;
+  border-left: 0.25rem solid #22c55e;
+  position: relative;
+  animation: slideIn 0.4s ease-out;
+  backdrop-filter: blur(10px);
+}
+
+.operation-usecase.compact::before {
+  content: '🎯';
+  position: absolute;
+  top: 0.6rem;
+  left: 0.75rem;
+  font-size: 1rem;
+}
+
+.operation-usecase.compact p {
+  margin: 0;
+  margin-left: 24px;
+  color: #065f46;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+  .operation-usecase.compact strong {
+  color: #047857;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes containerFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gradientText {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+  .operation-description.compact {
+  margin-top: 0.5rem;
+  padding: 0.875rem 1.125rem;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(240, 147, 251, 0.05) 100%);
+  border: 1px solid rgba(102, 126, 234, 0.2);
+  border-radius: 0.75rem;
+  border-left: 0.25rem solid #667eea;
+  position: relative;
+  animation: slideIn 0.4s ease-out;
+  backdrop-filter: blur(10px);
+}
+
+.operation-description.compact::before {
+  content: '💡';
+  position: absolute;
+  top: 0.875rem;
+  left: 0.875rem;
+  font-size: 1.1rem;
+}
+
+.operation-description.compact p {
+  margin: 0;
+  margin-left: 28px;
+  color: #4a5568;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+.result.compact {
+  margin-top: 20px;
+  padding: 20px;
+}
+
+.button-group {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .layout-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .credentials-section {
+    order: -1;
+    /* Tablet: Remove fixed height, let it flow naturally */
+    height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .credentials-section {
+    /* Mobile: Definitely no fixed height */
+    height: auto;
+  }
+  .main-container {
+    padding: 1.5rem;
+    margin: 1rem;
+    max-width: calc(100vw - 2rem);
+  }
+  
+  .header h1 {
+    font-size: 2rem;
+  }
+  
+  .button-group {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 12px;
+  }
+  
+  .main-container {
+    padding: 20px;
+    margin: 8px;
+  }
+  
+  .header h1 {
+    font-size: 1.8rem;
+  }
+  
+  .layout-grid {
+    gap: 20px;
+  }
+
+  /* prevent horizontal overflow for form controls on small screens */
+  .input-with-tooltip {
+    width: 100%;
+  }
+  .input-with-tooltip select {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+/* ===== Restored core form, button, modal and result styles ===== */
+/* Form elements */
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  color: #374151;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  max-width: 100%;
+  padding: 0.875rem 1rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 0.75rem;
+  background: #fff;
+  color: #374151;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.12);
+}
+
+.form-group input.error,
+.form-group select.error {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.08);
+}
+
+.error-message {
+  color: #dc2626;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-top: 0.375rem;
+  text-align: left !important;
+}
+
+/* Buttons */
+.button-group {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.submit-btn,
+.reset-btn,
+.modal-ok-btn,
+.copy-btn {
+  border: none;
+  border-radius: 0.75rem;
+  padding: 0.875rem 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  box-shadow: 0 8px 18px rgba(102, 126, 234, 0.25);
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(102, 126, 234, 0.3);
+}
+
+.submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.reset-btn {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.reset-btn:hover {
+  background: #e5e7eb;
+}
+
+.copy-btn {
+  padding: 0.625rem 0.75rem;
+  background: #f9fafb;
+  color: #374151;
+}
+
+.copy-btn:hover {
+  background: #eef2ff;
+}
+
+/* Loading spinner inside submit */
+.loading-spinner {
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-top-color: #fff;
+  border-radius: 50%;
+  margin-right: 0.5rem;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Result value display */
+.value-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.operation-info {
+  /* Operation styled consistently with Output Value: label outside, value inside */
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* operation label already added as .operation-info label by user */
+
+/* Box that contains the operation value, matching Output Value box */
+.operation-box {
+  border: 2px solid #e5e7eb;
+  border-radius: 0.75rem;
+  background: #ffffff;
+  padding: 0.75rem 1rem;
+}
+
+.operation-text {
+  color: #111827;
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.value-display label {
+  display: block;
+  color: #374151;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.operation-info label {
+    display: block;
+    color: #374151;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+
+.value-box {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #ffffff;
+  border: 2px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 0.75rem 0.75rem 0.75rem 1rem;
+  width: 100%;
+  max-width: 100%;
+}
+
+.value-text {
+  flex: 1;
+  word-break: break-all;
+  color: #111827;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+/* Push copy button to the rightmost within the value box */
+.value-box .copy-btn {
+  margin-left: auto;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  border-radius: 24px;
+  background: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal-content {
+  width: min(680px, calc(100vw - 2rem));
+  background: #fff;
+  border-radius: 2rem; /* 32px rounded corners */
+  box-shadow: 0 30px 60px rgba(0,0,0,0.25);
+  overflow: hidden;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 1.5rem;
+  background: linear-gradient(135deg, rgba(102,126,234,0.08), rgba(118,75,162,0.08));
+  border-bottom: 1px solid rgba(226,232,240,0.9);
+}
+
+/* Consistent modal title */
+.modal-header h3 {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.5rem;
+  font-weight: 700;
+}
+
+.modal-header.error-header {
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.08), rgba(249, 115, 22, 0.08));
+}
+
+.success-title { color: #16a34a; }
+.error-title { color: #dc2626; }
+
+.modal-close {
+  background: transparent;
+  border: none;
+  font-size: 1.25rem;
+  cursor: pointer;
+  color: #6b7280;
+}
+
+.modal-body {
+  padding: 1.25rem 1.5rem;
+}
+
+/* Consistent vertical rhythm inside modal body */
+.modal-body > * + * {
+  margin-top: 1rem;
+}
+
+.modal-footer {
+  padding: 1rem 1.5rem;
+  background: #f9fafb;
+  border-top: 1px solid rgba(226,232,240,0.9);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.modal-footer.error-footer {
+  background: #fff1f2;
+  border-top-color: #fecdd3;
+}
+
+.modal-ok-btn {
+  background: #111827;
+  color: #fff;
+}
+
+.modal-ok-btn.error-btn {
+  background: #dc2626;
+}
+
+.modal-ok-btn:hover {
+  transform: translateY(-2px);
+}
+
+.modal-close:hover {
+  color: #374151;
+}
+
+/* Error case – polished design similar to success */
+.modal-header.error-header {
+  background: rgba(239, 68, 68, 0.06);
+  border-bottom: 1px solid rgba(239, 68, 68, 0.25);
+}
+
+.error-title {
+  color: #7f1d1d;
+}
+
+.modal-footer.error-footer .modal-ok-btn.error-btn {
+  background: #ef4444;
+  box-shadow: none;
+}
+
+.modal-footer.error-footer .modal-ok-btn.error-btn:hover {
+  background: #dc2626;
+  transform: none;
+}
+
+.error-container {
+  margin-top: 0.25rem;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  background: #ffffff;
+  border: 1px solid #fecaca; /* light red border */
+}
+
+.error-info {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+}
+
+.error-info > div {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  column-gap: 0.75rem;
+  align-items: start;
+  padding: 0.5rem 0;
+  border-bottom: 1px dashed #fca5a5;
+}
+
+.error-info > div:last-child {
+  border-bottom: none;
+}
+
+.modal-error-label {
+  color: #374151; /* neutral label color to match app */
+  font-weight: 600;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.error-value {
+  color: #111827;
+  font-weight: 600;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.error-code .error-value,
+.error-status .error-value {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+/* Error details inside modal */
+.error-container {
+  text-align: left !important;
+}
+
+.error-info {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+  text-align: left !important;
+}
+
+.modal-error-label {
+  display: inline-block !important;
+  min-width: 140px;
+  color: #374151;
+  font-weight: 700;
+  text-align: left !important;
+}
+
+.error-code, .error-title, .error-message, .error-status {
+  display: flex;
+  gap: 0.5rem;
+  align-items: baseline;
+  color: #374151;
+}
+
+.error-value { color: #111827; font-weight: 600; }
